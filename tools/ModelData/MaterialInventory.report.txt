@@ -1,40 +1,40 @@
-Total meshes:               2062
-  with >=1 material:        2061
+Total meshes:               2437
+  with >=1 material:        2436
   with no material JSON:    1
-  with >1 material slots:   1278
-Unique material JSONs:      1522
+  with >1 material slots:   1617
+Unique material JSONs:      1657
 
 Top 30 most-referenced materials:
+    238  MI_Tier5_Palisade_Trim_Emissive                     RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Palisade_Trim_Emissive.json
+    236  MI_HomewardShrineQuartz                             RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_HomewardShrineQuartz.json
+    236  MI_Tier5_Doors_01                                   RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Doors_01.json
+    236  MI_Tier5_Doors_02                                   RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Doors_02.json
+    236  MI_Tier5_Floor_01                                   RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Floor_01.json
+    236  MI_Tier5_Floor_02                                   RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Floor_02.json
+    236  MI_Tier5_Floor_03                                   RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Floor_03.json
+    236  MI_Tier5_Palisade_Trim                              RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Palisade_Trim.json
+    236  MI_Tier5_Plaster                                    RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Plaster.json
+    236  MI_Tier5_Quartz                                     RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Quartz.json
+    236  MI_Tier5_Roof_Tiles_01                              RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Roof_Tiles_01.json
+    236  MI_Tier5_Stairs_01                                  RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Stairs_01.json
+    236  MI_Tier5_Wall_01                                    RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Wall_01.json
+    236  MI_Tier5_Wall_Trim                                  RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Wall_Trim.json
+    236  MI_Tier5_Wall_Wood_Trim                             RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Wall_Wood_Trim.json
+    236  MI_Tier5_Wall_Wood_White                            RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Art/Building_Kit/Tier5/Materials/MI_Tier5_Wall_Wood_White.json
     135  MI_Modular_Set_Tier_Trim                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier1/Materials/MI_Modular_Set_Tier_Trim.json
     134  MI_Modular_Set_Tier1_Wall_v2                        RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier1/Materials/MI_Modular_Set_Tier1_Wall_v2.json
-    123  MI_Tier3_Castle_Doors_01                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Castle_Doors_01.json
-    123  MI_Tier3_Castle_Floor_02                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Castle_Floor_02.json
-    123  MI_Tier3_Corner_Brick_01                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Corner_Brick_01.json
-    123  MI_Tier3_Roof_03                                    RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Roof_03.json
-    123  MI_Tier3_Wall_01                                    RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Wall_01.json
-    123  MI_Tier3_Wood_Trim_01                               RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Wood_Trim_01.json
+    131  MI_Tier3_Castle_Doors_01                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Castle_Doors_01.json
+    131  MI_Tier3_Castle_Floor_02                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Castle_Floor_02.json
+    131  MI_Tier3_Corner_Brick_01                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Corner_Brick_01.json
+    131  MI_Tier3_Roof_03                                    RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Roof_03.json
+    131  MI_Tier3_Wall_01                                    RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Wall_01.json
+    131  MI_Tier3_Wood_Trim_01                               RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier3/Materials/MI_Tier3_Wood_Trim_01.json
     111  lambert1                                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier1/lambert1.json
     110  MI_Modular_Set_Tier1_Roof                           RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier1/Materials/MI_Modular_Set_Tier1_Roof.json
     110  MI_Modular_Set_Tier1_Wall                           RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier1/Materials/MI_Modular_Set_Tier1_Wall.json
     109  MI_Modular_Set_Tier1_Extended_Roof                  RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier1/Materials/MI_Modular_Set_Tier1_Extended_Roof.json
     109  MI_Modular_Set_Tier1_Floor                          RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier1/Materials/MI_Modular_Set_Tier1_Floor.json
     109  MI_T1_Pallisade_Wall_01                             RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier1/Materials/MI_T1_Pallisade_Wall_01.json
-    101  MI_Modular_Set_Tier2_Floor                          RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier2/Materials/MI_Modular_Set_Tier2_Floor.json
-    101  MI_Modular_Set_Tier2_Foundation                     RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier2/Materials/MI_Modular_Set_Tier2_Foundation.json
-    101  MI_Modular_Set_Tier2_Roof                           RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier2/Materials/MI_Modular_Set_Tier2_Roof.json
-    101  MI_Modular_Set_Tier2_Trim9990                       RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier2/Materials/MI_Modular_Set_Tier2_Trim9990.json
-    101  MI_Modular_Set_Tier2_Wall                           RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier2/Materials/MI_Modular_Set_Tier2_Wall.json
-    101  MI_T2_Pallisade_Wall_01                             RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier2/Materials/MI_T2_Pallisade_Wall_01.json
-    101  lambert1                                            RSDragonwilds/Content/Art/Env/Base_Building/BuildingKit/Tier2/lambert1.json
-     67  MI_Ash_Branches                                     RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_Ash_Branches.json
-     64  MI_BM_AshTree_Leaves                                RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_BM_AshTree_Leaves.json
-     64  MI_BM_AshTree_Segments                              RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_BM_AshTree_Segments.json
-     64  MI_BM_AshTree_Trunk                                 RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_BM_AshTree_Trunk.json
-     64  MI_BM_Fallen_Log                                    RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_BM_Fallen_Log.json
-     64  MI_BM_OakTree_Leaves                                RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_BM_OakTree_Leaves.json
-     64  MI_BM_OakTree_Leaves_Saplings                       RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_BM_OakTree_Leaves_Saplings.json
-     64  MI_BM_OakTrunk                                      RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_BM_OakTrunk.json
-     64  MI_BloodwoodTree_Leaves                             RSDragonwilds/Content/Art/Env/Landscape/Foliage/Trees/Materials/MI_BloodwoodTree_Leaves.json
 
 Bottom 10 least-referenced:
       1  MI_Vulture_01                                       RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Art/Skeleton/NPC/Avian/Vulture_01/Materials/MI_Vulture_01.json
